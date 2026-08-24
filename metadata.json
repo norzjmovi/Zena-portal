@@ -1,0 +1,6 @@
+{
+  "name": "Ethiopian History Portal",
+  "description": "An authoritative, interactive educational portal dedicated to the rich history of Ethiopia, featuring era-by-era deep dives, key battle histories, and an interactive scrollable timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
